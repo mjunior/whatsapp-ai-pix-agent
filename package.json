@@ -1,0 +1,30 @@
+{
+  "name": "whatsapp-langchain",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --inspect --env-file .env --watch src/index.ts",
+    "test:dev": "node --inspect --env-file .env --watch --test ./tests/**/*.test.ts",
+    "test": "node --inspect --env-file .env --test ./tests/**/*.test.ts",
+    "langgraph:serve": "npx @langchain/langgraph-cli@latest dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^1.1.19",
+    "@openrouter/sdk": "^0.10.2",
+    "@types/node": "^24.12.0",
+    "fastify": "^5.7.4",
+    "langchain": "^1.2.17"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
