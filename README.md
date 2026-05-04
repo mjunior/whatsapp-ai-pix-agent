@@ -1,6 +1,13 @@
 <h1 align="center">WhatsApp LangChain</h1>
 
 <p align="center">
+  Follow me on Instagram:
+  <a href="https://instagram.com/mjuniordev" target="_blank">
+    @Mjuniordev
+  </a>
+</p>
+
+<p align="center">
   <img src="prints/preview.webp" alt="WhatsApp LangChain preview" width="720" />
 </p>
 
